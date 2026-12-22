@@ -51,3 +51,7 @@ Note: Fast printer discover language by *file suffix*.
 ## TODO
 - More languages support.
 - Customized config for auto select word.
+
+## License
+
+This project is licensed under the [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license.
